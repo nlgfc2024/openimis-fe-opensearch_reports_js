@@ -8,6 +8,8 @@ export const PAYMENT_REPORTS = 'Payment';
 export const INDIVIDUAL_REPORTS = 'Individual';
 export const GROUPS_REPORTS = 'Group';
 export const DATA_UPDATES_REPORTS = 'DataUpdates';
+// Dashboard record shown on the PWP dashboard page (Manage Dashboards: name and URL)
+export const PWP_DASHBOARD = 'PWP summary';
 
 export const BENEFICIARY_REPORTS_URL = 'goto/f36ce4c256637ca76cc31db315696e5a?security_tenant=private';
 export const GRIEVANCE_REPORTS_URL = 'goto/07f453c884ec6b24eaa5e44df8fee4e5?security_tenant=private';
