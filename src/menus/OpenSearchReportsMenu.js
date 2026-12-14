@@ -10,6 +10,7 @@ import {
   Person,
   People,
   Update,
+  Dashboard,
 } from '@material-ui/icons';
 import PaymentIcon from '@material-ui/icons/Payment';
 import ToolIcon from '@material-ui/icons/Build';
@@ -23,6 +24,12 @@ import { OPENSEARCH_REPORTS_MAIN_MENU_CONTRIBUTION_KEY } from '../constants';
 function OpenSearchReportsMenu(props) {
   // TO-DO add rights
   const entries = [
+    {
+      text: formatMessage(props.intl, 'openSearchReports', 'openSearch.pwpDashboard'),
+      icon: <Dashboard />,
+      route: '/pwpDashboard',
+      id: 'openSearch.pwpDashboard',
+    },
     {
       text: formatMessage(props.intl, 'openSearchReports', 'openSearch.individualReports'),
       icon: <Person />,
