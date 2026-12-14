@@ -6,6 +6,7 @@ import {
   Person,
   People,
   Update,
+  Dashboard,
 } from '@material-ui/icons';
 import PaymentIcon from '@material-ui/icons/Payment';
 import ToolIcon from '@material-ui/icons/Build';
@@ -21,6 +22,7 @@ import reducer from './reducer';
 import IndividualReportsPage from './pages/IndividualReportsPage';
 import GroupReportsPage from './pages/GroupReportsPage';
 import DataUpdatesReportsPage from './pages/DataUpdatesReportsPage';
+import PwpDashboardPage from './pages/PwpDashboardPage';
 
 const DEFAULT_CONFIG = {
   translations: [{ key: 'en', messages: messagesEn }],
@@ -34,9 +36,16 @@ const DEFAULT_CONFIG = {
     { path: 'grievanceReports', component: GrievanceReportsPage },
     { path: 'dataUpdatesReports', component: DataUpdatesReportsPage },
     { path: 'paymentReports', component: PaymentReportsPage },
+    { path: 'pwpDashboard', component: PwpDashboardPage },
     { path: 'dashboardConfiguration', component: OpenSearchDashboardConfigPage },
   ],
   'OpenSearch.MainMenu': [
+    {
+      text: <FormattedMessage module="openSearchReports" id="openSearch.pwpDashboard" />,
+      icon: <Dashboard />,
+      route: '/pwpDashboard',
+      id: 'openSearch.pwpDashboard',
+    },
     {
       text: <FormattedMessage module="openSearchReports" id="openSearch.individualReports" />,
       icon: <Person />,
