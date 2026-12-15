@@ -11,7 +11,8 @@ function OpenSearchDashboard(props) {
     <iframe
       src={`${currentOrigin}/${openSearchBaseRootPath}/${dashboardUrl}`}
       title="OpenSearch Dashboard" // Add a unique title property
-      style={{ position: "absolute", width: "80%", height: "90%" }}
+      // Fills the page below the header, so the dashboard's own controls (time range, refresh) stay visible
+      style={{ display: "block", width: "100%", height: "calc(100vh - 120px)", border: "none" }}
       allow="same-origin allow-scripts"
     />
   );
